@@ -29,3 +29,19 @@ mongod --config /usr/local/etc/mongod.conf # start mongo daemon
 https://docs.mongodb.com/getting-started/node/import-data/
 
 ## NodeJS quickstart
+
+    npm install --save mongodb assert
+
+**index.js**
+```js
+import { MongoClient } from 'mongodb';
+import assert from 'assert';
+
+const mongoDbUrl = 'mongodb://localhost:27017/test';
+
+MongoClient.connect(mongoDbUrl, (err, db) => {
+  assert.equal(null, err);
+  console.log('Connected to mongodb.');
+  db.close();
+});
+```
