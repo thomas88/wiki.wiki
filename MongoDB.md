@@ -11,9 +11,7 @@
 brew update
 brew install mongodb
 
-mkdir -p /data/db # create default data directory
-
-mongod # start mongo daemon
+mongod --config /usr/local/etc/mongod.conf # start mongo daemon
 ```
 
 ## Basics
