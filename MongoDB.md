@@ -14,6 +14,12 @@ brew install mongodb
 mongod --config /usr/local/etc/mongod.conf # start mongo daemon
 ```
 
+## MongoDB Compass
+
+MongoDB Compass is the official MongoDB GUI.
+
+https://www.mongodb.com/products/compass
+
 ## Basics
 
 - MongoDB stores records in *documents*, which are data structures composed of field and value pairs (similar to JSON objects).
