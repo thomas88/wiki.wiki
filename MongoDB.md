@@ -14,11 +14,9 @@ brew install mongodb
 mongod --config /usr/local/etc/mongod.conf # start mongo daemon
 ```
 
-## MongoDB Compass
+### MongoDB Compass
 
-MongoDB Compass is the official MongoDB GUI.
-
-https://www.mongodb.com/products/compass
+[MongoDB Compass](https://www.mongodb.com/products/compass) is the official MongoDB GUI.
 
 ## Basics
 
